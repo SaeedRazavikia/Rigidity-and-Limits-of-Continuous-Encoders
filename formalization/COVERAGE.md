@@ -1,13 +1,18 @@
 # Coverage of the current manuscript
 
 This inventory covers ten results in
-[arXiv:2610.21536v1](https://arxiv.org/abs/2610.21536v1).
+[arXiv:2610.21536v2](https://arxiv.org/abs/2610.21536v2).
 The [statement and proof guide](../docs/STATEMENTS.md) connects each paper result
 to its Lean declarations. [paper_targets.json](paper_targets.json) retains the
 reviewed statement excerpts, paper links, and declaration mappings.
 `python3 check_correspondence.py` checks this local correspondence record;
 mathematical correspondence to the external paper still requires reading the
 statements and their hypotheses.
+
+The ten numbered statements were compared with the official v2 text on
+4 November 2026; their mathematical content and numbering match the existing
+catalog. The [reconciliation record](notes/arxiv-v2-alignment.md) distinguishes
+this reference update from the historical kernel audit.
 
 The core verified areas are full heterogeneous rigidity, general
 SDP attainment, Gaussian converse and optimization proofs, and general grid

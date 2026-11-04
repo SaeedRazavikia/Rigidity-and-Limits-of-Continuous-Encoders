@@ -1,7 +1,7 @@
 # Paper-to-Lean correspondence
 
 The [statement and proof guide](../docs/STATEMENTS.md) is the reader-facing
-entry point for [arXiv:2610.21536v1](https://arxiv.org/abs/2610.21536v1).
+entry point for [arXiv:2610.21536v2](https://arxiv.org/abs/2610.21536v2).
 
 [`COVERAGE.md`](COVERAGE.md) records the scope of all ten current manuscript
 targets. This map names the strongest relevant declarations and the bridges

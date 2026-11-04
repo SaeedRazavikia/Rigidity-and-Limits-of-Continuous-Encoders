@@ -2,12 +2,16 @@
 
 Machine-checked proofs accompanying Saeed Razavikia's paper,
 **[It Takes Two Moments: Rigidity and Limits of Continuous Encoders for
-Over-the-Air Computation](https://arxiv.org/abs/2610.21536v1)**.
+Over-the-Air Computation](https://arxiv.org/abs/2610.21536v2)**.
 
 The formalization covers **Theorems 1–5, Propositions 1–4, and Lemma 1**, under
-their stated hypotheses in **arXiv:2610.21536v1**. The paper is available on
-[arXiv](https://arxiv.org/html/2610.21536v1); this repository contains its Lean
+their stated hypotheses in **arXiv:2610.21536v2**. The paper is available on
+[arXiv](https://arxiv.org/html/2610.21536v2); this repository contains its Lean
 companion and verification materials.
+
+The reference edition is **arXiv:2610.21536v2**, revised 27 October 2026.
+The versioned paper determines the scope of the statement catalog and coverage
+claims. See the [v2 reconciliation record](formalization/notes/arxiv-v2-alignment.md).
 
 ## Read the proofs
 

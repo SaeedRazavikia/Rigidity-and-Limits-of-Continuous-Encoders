@@ -1,7 +1,7 @@
 # Paper statements and Lean proofs
 
 A reading guide to [*It Takes Two Moments: Rigidity and Limits of Continuous
-Encoders for Over-the-Air Computation*, arXiv:2610.21536v1](https://arxiv.org/abs/2610.21536v1)
+Encoders for Over-the-Air Computation*, arXiv:2610.21536v2](https://arxiv.org/abs/2610.21536v2)
 by Saeed Razavikia. Each entry links the paper's statement and proof to the
 corresponding checked Lean declarations.
 
@@ -39,8 +39,8 @@ $G=U^{\mathsf T}U$, and $w(m)=\nabla f(m)$.
 <a id="thm-rigidity"></a>
 ## Theorem 1 — Heterogeneous rigidity
 
-[Paper statement](https://arxiv.org/html/2610.21536v1#Thmtheorem1)
-· [Paper proof: Appendix A-A](https://arxiv.org/html/2610.21536v1#A1.SS1)
+[Paper statement](https://arxiv.org/html/2610.21536v2#Thmtheorem1)
+· [Paper proof: Appendix A-A](https://arxiv.org/html/2610.21536v2#A1.SS1)
 
 For $K\ge4$, assume each local feature is continuous on $I$ and $C^1$ in its
 interior, and each family $1,\phi_{1,k},\phi_{2,k}$ is linearly independent.
@@ -67,8 +67,8 @@ nonsingular. **Correspondence: complete.**
 <a id="thm-sdp"></a>
 ## Theorem 2 — Exact SDP design and attainment
 
-[Paper statement](https://arxiv.org/html/2610.21536v1#Thmtheorem2)
-· [Paper proof: Appendix A-B](https://arxiv.org/html/2610.21536v1#A1.SS2)
+[Paper statement](https://arxiv.org/html/2610.21536v2#Thmtheorem2)
+· [Paper proof: Appendix A-B](https://arxiv.org/html/2610.21536v2#A1.SS2)
 
 For $K\ge2$, $P>0$, continuous local/receiver functions, and nonconstant $f$,
 the maximum robustness over peak-feasible common-column encoders is
@@ -98,8 +98,8 @@ Singular blocks, dependent features, and zero optimum are included.
 <a id="prop-amplification"></a>
 ## Proposition 1 — Sharp uniform noise amplification
 
-[Paper statement](https://arxiv.org/html/2610.21536v1#Thmproposition1)
-· [Paper proof: Appendix B-A](https://arxiv.org/html/2610.21536v1#A2.SS1)
+[Paper statement](https://arxiv.org/html/2610.21536v2#Thmproposition1)
+· [Paper proof: Appendix B-A](https://arxiv.org/html/2610.21536v2#A2.SS1)
 
 For continuous encoders and a continuous nonconstant target, the least uniform
 noise-amplification constant is
@@ -120,8 +120,8 @@ as a real number. **Correspondence: complete.**
 <a id="thm-decoder"></a>
 ## Theorem 3 — A decoder given by a minimum
 
-[Paper statement](https://arxiv.org/html/2610.21536v1#Thmtheorem3)
-· [Paper proof: Appendix B-B](https://arxiv.org/html/2610.21536v1#A2.SS2)
+[Paper statement](https://arxiv.org/html/2610.21536v2#Thmtheorem3)
+· [Paper proof: Appendix B-B](https://arxiv.org/html/2610.21536v2#A2.SS2)
 
 Under Theorem 2's assumptions, a positive-score common-column encoder has the
 paper's decoder
@@ -141,8 +141,8 @@ $|D(r_{\mathcal E}(s)+z)-f(s)|\le L_{\mathcal E}|z|$.
 <a id="prop-radius-minimax"></a>
 ## Proposition 2 — Minimax error for bounded noise
 
-[Paper statement](https://arxiv.org/html/2610.21536v1#Thmproposition2)
-· [Paper proof: Appendix B-C](https://arxiv.org/html/2610.21536v1#A2.SS3)
+[Paper statement](https://arxiv.org/html/2610.21536v2#Thmproposition2)
+· [Paper proof: Appendix B-C](https://arxiv.org/html/2610.21536v2#A2.SS3)
 
 For a fixed continuous encoder, continuous target, and noise bound $|z|\le r$,
 define $\omega_{\mathcal E}(d)$ as the largest target difference between
@@ -165,8 +165,8 @@ included. **Correspondence: complete.**
 <a id="thm-identifiable-minimax"></a>
 ## Theorem 4 — Gaussian minimax limits
 
-[Paper statement](https://arxiv.org/html/2610.21536v1#Thmtheorem4)
-· [Paper proof: Appendix C-A](https://arxiv.org/html/2610.21536v1#A3.SS1)
+[Paper statement](https://arxiv.org/html/2610.21536v2#Thmtheorem4)
+· [Paper proof: Appendix C-A](https://arxiv.org/html/2610.21536v2#A3.SS1)
 
 Assume the paper's $C^1$ receiver conditions and
 $\mathcal M_K=\overline{\operatorname{int}\mathcal M_K}$. For each fixed
@@ -195,8 +195,8 @@ factor $K$ and total complex-noise normalization are retained.
 <a id="prop-general-small-noise"></a>
 ## Proposition 3 — Fixed-prior Gaussian limit
 
-[Paper statement](https://arxiv.org/html/2610.21536v1#Thmproposition3)
-· [Paper proof: Appendix C-B](https://arxiv.org/html/2610.21536v1#A3.SS2)
+[Paper statement](https://arxiv.org/html/2610.21536v2#Thmproposition3)
+· [Paper proof: Appendix C-B](https://arxiv.org/html/2610.21536v2#A3.SS2)
 
 Under the same $C^1$ receiver assumptions, fix a nonsingular encoder and a
 regular moment prior $\pi$—with a positive $C^1$ density on an open, full-mass interior region—the optimum average MSE over
@@ -217,8 +217,8 @@ The identity [`Analog.MinimumDecoderGaussianLimit.minimumDecoder_eq_paper_decode
 <a id="prop-score"></a>
 ## Lemma 1 — Endpoint formula for the score
 
-[Paper statement](https://arxiv.org/html/2610.21536v1#Thmlemma1)
-· [Paper proof: Appendix D-A](https://arxiv.org/html/2610.21536v1#A4.SS1)
+[Paper statement](https://arxiv.org/html/2610.21536v2#Thmlemma1)
+· [Paper proof: Appendix D-A](https://arxiv.org/html/2610.21536v2#A4.SS1)
 
 For $K\ge4$, shared features $(s,\phi(s))$, target $f(m)=m_2-\psi(m_1)$,
 and the paper's strictly convex/concave shape and differentiability assumptions
@@ -240,8 +240,8 @@ Admissible pairs with received distance tending to zero approach the infimum.
 <a id="thm-parabola"></a>
 ## Proposition 4 — Quadratic and quartic optimal encoders
 
-[Paper statement](https://arxiv.org/html/2610.21536v1#Thmproposition4)
-· [Paper proof: Appendix D-B](https://arxiv.org/html/2610.21536v1#A4.SS2)
+[Paper statement](https://arxiv.org/html/2610.21536v2#Thmproposition4)
+· [Paper proof: Appendix D-B](https://arxiv.org/html/2610.21536v2#A4.SS2)
 
 For $K\ge4$, $P>0$, and an even $C^1$ strictly convex or strictly concave
 receiver function $\psi$, put $M=|\psi'(1)|$ and $f(m)=m_2-\psi(m_1)$.
@@ -274,8 +274,8 @@ attain the displayed values at every $P>0$, including the unique quartic root.
 <a id="thm-certifiedgrid"></a>
 ## Theorem 5 — Certified discretization
 
-[Paper statement](https://arxiv.org/html/2610.21536v1#Thmtheorem5)
-· [Paper proof: Appendix D-C](https://arxiv.org/html/2610.21536v1#A4.SS3)
+[Paper statement](https://arxiv.org/html/2610.21536v2#Thmtheorem5)
+· [Paper proof: Appendix D-C](https://arxiv.org/html/2610.21536v2#A4.SS3)
 
 Assume $K\ge1$, $P>0$, $C^2$ node features with each family
 $1,\phi_{1,k},\phi_{2,k}$ independent, and a continuous nonconstant target.
